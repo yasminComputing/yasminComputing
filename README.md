@@ -9,7 +9,7 @@ Durante a graduação, venho desenvolvendo projetos acadêmicos principalmente c
 
 Tenho experiência profissional na área administrativa, que contribuiu para o desenvolvimento de **organização, responsabilidade, atenção aos detalhes e trabalho em equipe**.
 
-Atualmente, busco uma **oportunidade de estágio em Desenvolvimento de Software**, onde possa aplicar meus conhecimentos, contribuir com a equipe e continuar evoluindo profissionalmente.
+Atualmente, atuo como estagiária de suporte em TI na Câmara de Vereadores de Santa Maria.
 
 ---
 
